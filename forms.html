@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!-- Declares the document type as HTML5 -->
+<html lang="en" dir="ltr">
+  <head>
+    <!-- Character encoding -->
+    <meta charset="utf-8">
+
+    <!-- Title shown on the browser tab -->
+    <title>Exercise 2</title>
+  </head>
+
+  <body>
+    <!-- Form starts here -->
+    <!-- When submitted, it sends data to Appreciate.html using GET method -->
+    <form action="Appreciate.html" method="get">
+
+      <!-- Main heading -->
+      <h1>Course Sign Up Page</h1>
+
+      <!-- Instructions for the user -->
+      <p>Please Note: First Name, Last Name, Password, and Email are required</p>
+
+      <!-- First name input -->
+      <label for="firstName">First name:</label>
+      <input 
+        id="firstName" 
+        type="text" 
+        placeholder="First name" 
+        required
+      >
+
+      <!-- Last name input -->
+      <label for="lastName">Last name:</label>
+      <input 
+        id="lastName" 
+        type="text" 
+        placeholder="Last name" 
+        required
+      >
+
+      <p></p>
+
+      <!-- Email input -->
+      <label for="email">Email:</label>
+      <input 
+        id="email" 
+        type="email" 
+        placeholder="name@email.com" 
+        required
+      >
+
+      <!-- Password input -->
+      <label for="password">Password:</label>
+      <input 
+        id="password" 
+        type="password" 
+        placeholder="password" 
+        required
+      >
+
+      <!-- Age confirmation using radio buttons -->
+      <p>Are you over the age of 18?</p>
+
+      <label for="above">Yes:</label>
+      <input 
+        id="above" 
+        type="radio" 
+        name="age" 
+        value="yes"
+      >
+
+      <label for="below">No:</label>
+      <input 
+        id="below" 
+        type="radio" 
+        name="age" 
+        value="no"
+      >
+
+      <!-- Payment method selection -->
+      <p>Do you have a Credit Card or PayPal?</p>
+      <select name="payment">
+        <option value="credit">Credit Card</option>
+        <option value="paypal">PayPal</option>
+      </select>
+
+      <p></p>
+
+      <!-- Submit button -->
+      <input type="submit" value="Sign Up">
+
+    </form>
+    <!-- Form ends here -->
+
+  </body>
+</html>
